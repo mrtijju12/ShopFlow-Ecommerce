@@ -68,3 +68,9 @@ The `.env` files are ignored by git to protect sensitive API keys. Always use `.
 
 ## 📄 License
 MIT License
+
+## Acknowledgements
+
+This project was originally based on [ECommerce-MERN-razorpay](https://github.com/govardhareddy23/ECommerce-MERN-razorpay).
+
+The original codebase served as a starting point for further learning, customisation and development.
